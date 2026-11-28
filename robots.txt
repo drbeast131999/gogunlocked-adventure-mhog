@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drbeast131999.github.io/gogunlocked-adventure-mhog/sitemap.xml
